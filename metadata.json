@@ -1,0 +1,8 @@
+{
+  "name": "Remix PUTIN RUN: Escape the Snowstorm",
+  "description": "Fast-paced 3D cartoon endless runner down a snowy city boulevard. Dodge bears, flying hockey pucks, judo mats, snowmen, and falling icicles while grabbing golden hockey sticks and power tea shields.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
